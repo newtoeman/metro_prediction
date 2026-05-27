@@ -30,3 +30,8 @@ origins/
 finish/
 data/
 texs/
+report/
+prompts/
+check_shape.py
+example.py
+
